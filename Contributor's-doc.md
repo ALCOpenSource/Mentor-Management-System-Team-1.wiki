@@ -109,10 +109,8 @@ Mentors are volunteers who interact directly with the learners with the sole res
 You should take these steps to get ready to start contributing to the project.
 
  1. Go through the README.
- 2. Go through the Issue Tracker Board for your project. 
-            
-![image](https://user-images.githubusercontent.com/35475543/218374159-d3bac964-2899-41f9-8237-8765bc4d861c.png)
-
+ 2. Go through the Issue Tracker Board for your project.            
+![image](https://user-images.githubusercontent.com/35475543/218374643-f5264bd1-056d-4b6e-b62d-8f515ab5349d.png)
 3. Select an issue (Ensure your mentors assigns it to you), then move the issue to the Issue Tracker Board.
 4. Check here on[ how to clone the repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 5. Create your branch from develop branch (Ref. README). [How to create a branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches)
