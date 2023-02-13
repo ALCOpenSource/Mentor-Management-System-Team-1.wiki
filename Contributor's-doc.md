@@ -94,7 +94,7 @@ As a MM user, I must be able to:
 
 
 
-## Bio Details each user category
+## User category details
 **Admin**
 Andela's staff, mainly the Program Manager, oversees the end-to-end execution of a learning program. In addition, he coordinates all resources to ensure the program is delivered to meet the set-out goal.
 Allow signing into the system through Andela's email account only. He has a job title.
@@ -105,12 +105,13 @@ Program Assistants assist the program managers in the execution of a learning pr
 **Mentor**
 Mentors are volunteers who interact directly with the learners with the sole responsibility of unblocking them and encouraging them to meet learning goals. Usually, we have a mentor to a group of 10 -20 learners.
 
-## Contributors  Guidelines
+## Contributors Guidelines
 You should take these steps to get ready to start contributing to the project.
 
  1. Go through the README.
  2. Go through the Issue Tracker Board for your project. 
-
+            
+![image](https://user-images.githubusercontent.com/35475543/218374159-d3bac964-2899-41f9-8237-8765bc4d861c.png)
 
 3. Select an issue (Ensure your mentors assigns it to you), then move the issue to the Issue Tracker Board.
 4. Check here on[ how to clone the repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
