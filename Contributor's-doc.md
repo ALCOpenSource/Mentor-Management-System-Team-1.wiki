@@ -1,4 +1,4 @@
-#**Mentors Management System - Doc**
+**Mentors Management System - Doc**
 
 Mentors Management System(MMS) is a people management app that enables proper coordination of mentors needed to execute projects, ranging from recruitment to offboarding.
 
@@ -166,80 +166,3 @@ You should take these steps to get ready to start contributing to the project.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-hhhhh
