@@ -117,7 +117,7 @@ You should take these steps so you can start contributing to the project.
 6. Code and submit a PR.
 7. Move the issue to the Issue Tracker Board, e.g., Todo, In-progress and Done.
 
-## Project Deliverables: (12 weeks)
+## Project Deliverables: (10 weeks)
 
 * 1st Sprint (2 weeks): ADMIN - AUTH | DASHBOARD | PROFILE | SETTINGS
 
