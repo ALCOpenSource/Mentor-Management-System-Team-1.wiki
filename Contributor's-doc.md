@@ -106,7 +106,7 @@ Program Assistants assist the program managers in the execution of a learning pr
 Mentors are volunteers who interact directly with the learners with the sole responsibility of unblocking them and encouraging them to meet learning goals. Usually, we have a mentor to a group of 10 -20 learners.
 
 ## Contributors Guidelines
-You should take these steps to get ready to start contributing to the project.
+You should take these steps so you can start contributing to the project.
 
  1. Go through the README.
  2. Go through the Issue Tracker Board for your project.            
@@ -131,8 +131,7 @@ You should take these steps to get ready to start contributing to the project.
 
 * 5th Sprint (2 weeks): 1. ADMIN - APPROVAL REQUESTS
                         2. ADMIN - NOTIFICATION | SEARCH
-
-* 6th Sprint (2 weeks): ADMIN - CERTIFICATES
+                        3.  ADMIN - CERTIFICATES
 
 
 
